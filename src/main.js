@@ -1,4 +1,3 @@
-const shellPid = +env.get("shell_pid");
 const { proc } = await load("process.js");
 
-runApp(proc, $METADATA, shellPid);
+runApp(proc, $METADATA, SHELL_PID);

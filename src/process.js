@@ -1,30 +1,22 @@
 const html = await loadHtml("body.html");
 
 class proc extends ThirdPartyAppProcess {
-	constructor(handler, pid, parentPid, app, workingDirectory, ...args) {
-		super(handler, pid, parentPid, app, workingDirectory);
-	}
+  constructor(pid, parentPid, app, operationId, workingDirectory) {
+    super(pid, parentPid, app, operationId, workingDirectory);
+  }
 
-	async render() {
-		const body = this.getBody();
-		body.innerHTML = html;
+  async render() {
+    const body = this.getBody();
+    const win = this.getWindow();
 
-		this.main();
-	}
+    body.innerHTML = html;
+    const elm = body.querySelector("#widthAndHeight");
 
-	main() {
-		if (this._disposed) return;
-
-		const elm = document.getElementById(
-			"oAnblu_winsizeutil_widthandheight",
-		);
-
-		const win = this.getWindow();
-		new ResizeObserver(() => {
-			if (this._disposed) return;
-			elm.textContent = `${Math.round(win.offsetWidth)}x${Math.round(win.offsetHeight)}`;
-		}).observe(win);
-	}
+    new ResizeObserver(() => {
+      if (this._disposed) return;
+      elm.textContent = `${Math.round(win.offsetWidth)}x${Math.round(win.offsetHeight)}`;
+    }).observe(win);
+  }
 }
 
 return { proc };
