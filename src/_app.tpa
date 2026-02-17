@@ -1,0 +1,42 @@
+{
+	"metadata": {
+		"name": "Window Size Utility",
+		"version": "1.0.0",
+		"author": "oAnblu",
+		"icon": "@local:icon.png"
+	},
+	"position": {
+		"centered": true,
+		"x": 0,
+		"y": 0
+	},
+	"size": {
+		"w": 183,
+		"h": 115
+	},
+	"minSize": {
+		"w": 1,
+		"h": 1
+	},
+	"maxSize": {
+		"w": 1e+57,
+		"h": 1e+57
+	},
+	"state": {
+		"minimized": false,
+		"maximized": false,
+		"headless": false,
+		"resizable": true,
+		"fullscreen": false
+	},
+	"controls": {
+		"minimize": true,
+		"maximize": true,
+		"close": true
+	},
+	"glass": true,
+	"hidden": false,
+	"core": false,
+	"entrypoint": "main.js",
+	"id": "oAnblu_winsizeutil"
+}

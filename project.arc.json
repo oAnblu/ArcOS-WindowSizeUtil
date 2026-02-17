@@ -1,0 +1,19 @@
+{
+	"metadata": {
+		"name": "Window Size Utility",
+		"description": "Simple utility that tells you its window size.",
+		"author": "oAnblu",
+		"version": "1.0.0",
+		"installLocation": "U:/Applications/oAnblu_winsizeutil",
+		"appId": "oAnblu_winsizeutil",
+		"appGroup": "utilities",
+		"store": {
+			"image": "icon.png"
+		}
+	},
+	"outFile": "oAnblu_winsizeutil.arc",
+	"payloadDir": "src",
+	"devPort": 3128,
+	"buildHash": "0b530289",
+	"noHotRelaunch": false
+}

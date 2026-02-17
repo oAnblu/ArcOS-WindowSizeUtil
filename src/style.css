@@ -1,0 +1,11 @@
+#oAnblu_winsizeutil > div.body {
+	display: flex;
+	align-items: center;
+	justify-content: center;
+	padding: 15px;
+}
+
+#oAnblu_winsizeutil_widthandheight {
+	font-size: 28px;
+	font-weight: bold;
+}
